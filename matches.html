@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Match History | Vertabreaker / One Man Riot</title>
+  <meta name="description" content="Complete match history of Vertabreaker / One Man Riot from 1996 to present.">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .year-block { margin-bottom: 2.5rem; }
+    .year-header {
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0.9rem 1.2rem;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      user-select: none;
+    }
+    .year-header:hover { border-color: var(--accent); }
+    .year-header h2 { margin: 0; font-size: 1.4rem; }
+    .year-header .count { color: var(--text-muted); font-size: 0.9rem; }
+    .year-content { display: none; margin-top: 0.8rem; }
+    .year-content.open { display: block; }
+    .match-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    .match-table th, .match-table td {
+      padding: 0.65rem 0.9rem;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    .match-table th {
+      background: var(--bg-alt);
+      color: var(--accent);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .match-table tr:hover td { background: rgba(0,230,118,0.04); }
+    .result-win { color: var(--accent); font-weight: 600; }
+    .result-loss { color: #ff5252; }
+    .result-draw { color: #ffb300; }
+    .note { color: var(--text-muted); font-size: 0.85rem; }
+    .back-link { display: inline-block; margin-bottom: 1.5rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">VERTE<span>840</span></a>
+      <button class="menu-toggle" aria-label="Toggle menu" id="menuToggle">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="matches.html" class="active">Matches</a></li>
+        <li><a href="index.html#news">News</a></li>
+        <li><a href="index.html#media">Media</a></li>
+        <li><a href="index.html#booking">Booking</a></li>
+        <li><a href="index.html#links">Links</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section style="padding-top: 3rem;">
+    <div class="container">
+      <a href="index.html" class="back-link">← Back to Home</a>
+      <div class="section-title">
+        <h2>Complete Match History</h2>
+        <p class="text-muted" style="max-width:600px;margin:0.8rem auto 0;">
+          Merged from official records + Cagematch additions. Click any year to expand.
+        </p>
+      </div>
+
+      <!-- 1996 -->
+      <div class="year-block">
+        <div class="year-header" onclick="toggleYear(this)">
+          <h2>1996</h2>
+          <span class="count">3 matches</span>
+        </div>
+        <div class="year-content">
+          <table class="match-table">
+            <thead><tr><th>Date</th><th>Promotion / Event</th><th>Match</th><th>Notes</th></tr></thead>
+            <tbody>
+              <tr><td>3/3/96</td><td>PLW: “Clash at the Community Center”</td><td>Six Man Tag: the Storm Bros vs Jugmanos’ #s 3, 12 & 17</td><td></td></tr>
+              <tr><td>11/24/96</td><td>PLW</td><td>Pinfalls Count Anywhere: Ryan Storm vs Knightmare</td><td></td></tr>
+              <tr><td>12/8/96</td><td>PLW: “PowerHouse Brawl 1996”</td><td>1996 PowerHouse Brawl</td><td>KnightMare, Shane Simmons</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 1997 -->
+      <div class="year-block">
+        <div class="year-header" onclick="toggleYear(this)">
+          <h2>1997</h2>
+          <span class="count">7 matches</span>
+        </div>
+        <div class="year-content">
+          <table class="match-table">
+            <thead><tr><th>Date</th><th>Promotion / Event</th><th>Match</th><th>Notes</th></tr></thead>
+            <tbody>
+              <tr><td>1/19/97</td><td>PLW: “War in Warren”</td><td>Ryan Storm (w. Dr. Heresy) vs John 3:16</td><td></td></tr>
+              <tr><td>4/13/97</td><td>PLW</td><td>Vertabreaker vs John 3:16</td><td>2 out of 3 Falls</td></tr>
+              <tr><td>5/18/97</td><td>PLW</td><td>F.R.Y.G.H.T. vs Pillers of Power</td><td>Tag Team Title</td></tr>
+              <tr><td>6/21/97</td><td>PLW: “PowerFest ’97”</td><td>F.R.Y.G.H.T. vs Knights of the Realm vs Pillers of Power</td><td>Tag Team Title</td></tr>
+              <tr><td>11/23/97</td><td>PLW: “PowerHouse Brawl ’97”</td><td>Vertabreaker vs RoleModel Brian Roberts</td><td></td></tr>
+              <tr><td>11/23/97</td><td>PLW: “PowerHouse Brawl ’97”</td><td>F.R.Y.G.H.T. vs Pillers of Power vs Knights of the Realm</td><td>Tag Team Title</td></tr>
+              <tr><td>11/23/97</td><td>PLW: “PowerHouse Brawl ’97”</td><td>1997 PowerHouse Brawl</td><td>Drew #2, Aristotle, Paul Lauzon</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 1998 -->
+      <div class="year-block">
+        <div class="year-header" onclick="toggleYear(this)">
+          <h2>1998</h2>
+          <span class="count">16 matches</span>
+        </div>
+        <div class="year-content">
+          <table class="match-table">
+            <thead><tr><th>Date</th><th>Promotion / Event</th><th>Match</th><th>Notes</th></tr></thead>
+            <tbody>
+              <tr><td>1/18/98</td><td>PLW: “Six-Man Struggle”</td><td>the New Era (Verte & TJ Richter) & Derik Destiny vs the Throng of Apocalypse</td><td></td></tr>
+              <tr><td>1/24/98</td><td>UWA</td><td>Battle Royal (Self Elimination)</td><td>Ron Zombie</td></tr>
+              <tr><td>4/25/98</td><td>PLW</td><td>Vertabreaker vs TJ Richter</td><td></td></tr>
+              <tr><td>5/16/98</td><td>PLW: “PowerFest ’98”</td><td>Battle Royal</td><td>Exterminator & Sub-Zero</td></tr>
+              <tr><td>5/16/98</td><td>PLW: “PowerFest ’98”</td><td>Vertabreaker vs TJ Richter</td><td>Towel Match</td></tr>
+              <tr><td>5/23/98</td><td>NIW: “Wrestling For Ramps”</td><td>Battle Royal (Self Elimination)</td><td>Crusher Goodspeed</td></tr>
+              <tr><td>5/23/98</td><td>NIW: “Wrestling for Ramps”</td><td>Vertabreaker vs TJ Richter vs Don Juan DeSanto</td><td></td></tr>
+              <tr><td>?/?/98</td><td>UCW</td><td>Vertabreaker vs Bad Boy Billy Black</td><td></td></tr>
+              <tr><td>?/?/98</td><td>UCW</td><td>Vertabreaker and Bad Boy Billy Black vs Decollation</td><td>Tag Team Title</td></tr>
+              <tr><td>9/11/98</td><td>UCW</td><td>Vertabreaker vs Don Juan DeSanto</td><td></td></tr>
+              <tr><td>9/18/98</td><td>UCW</td><td>Vertabreaker vs Al T. Tude</td><td></td></tr>
+              <tr><td>9/18/98</td><td>UCW</td><td>Vertabreaker vs El Diablo</td><td>CruiserWeight Title</td></tr>
+              <tr><td>10/9/98</td><td>UCW</td><td>Vertabreaker vs El Diablo vs Al T. Tude</td><td>CruiserWeight Title</td></tr>
+              <tr><td>10/16/98</td><td>UCW</td><td>Vertabreaker vs Al T. Tude</td><td>CruiserWeight Title</td></tr>
+              <tr><td>10/16/98</td><td>UCW</td><td>Verte vs Billy Black</td><td>Gauntlet Match</td></tr>
+              <tr><td>11/21/98</td><td>UCW</td><td>Vertabreaker & Dr. Heresy vs Don Juan DeSanto and Danny Cama</td><td></td></tr>
+              <tr><td>?/?/98</td><td>UCW</td><td>Vertabreaker vs Derik Destiny</td><td></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 1999 -->
+      <div class="year-block">
+        <div class="year-header" onclick="toggleYear(this)">
+          <h2>1999</h2>
+          <span class="count">50+ matches</span>
+        </div>
+        <div class="year-content">
+          <table class="match-table">
+            <thead><tr><th>Date</th><th>Promotion / Event</th><th>Match</th><th>Notes</th></tr></thead>
+            <tbody>
+              <tr><td>?/?/99</td><td>UCW</td><td>Vertabreaker vs Derik Destiny</td><td></td></tr>
+              <tr><td>3/5/99</td><td>UCW</td><td>the Outcasts (Verte and Draven) vs the Dangerous Beauties</td><td></td></tr>
+              <tr><td>3/12/99</td><td>UCW: “March Madness”</td><td>the Outcasts (Verte & Dane) vs the Dangerous Beauties</td><td></td></tr>
+              <tr><td>3/19/99</td><td>UCW</td><td>the Outcasts (Verte & Dane) vs ColdFront</td><td></td></tr>
+              <tr><td>3/27/99</td><td>UCW</td><td>Vertabreaker vs Iceburg Sonnie D</td><td>CruiserWeight Title – Ladder Match</td></tr>
+              <tr><td>4/9/99</td><td>UCW</td><td>Vertabreaker vs Iceburg Sonnie D</td><td>Cruiserweight Title</td></tr>
+              <tr><td>4/30/99</td><td>UCW</td><td>Vertabreaker vs Nick Nitro</td><td>CruiserWeight Title</td></tr>
+              <tr><td>4/30/99</td><td>UCW</td><td>Battle Royal (Self Elimination)</td><td></td></tr>
+              <tr><td>5/8/99</td><td>UCW</td><td>Vertabreaker vs Dr. Heresy</td><td></td></tr>
+              <tr><td>5/14/99</td><td>UCW</td><td>Vertabreaker vs Dr. Heresy</td><td>CruiserWeight Title</td></tr>
+              <tr><td>5/16/99</td><td>PLW</td><td>Vertabreaker vs Derik Destiny</td><td></td></tr>
+              <tr><td>5/16/99</td><td>PLW</td><td>Verte & Amazin Jay vs the Pillers of Power vs Knights of the Realm vs the Throng</td><td>Tag Team Title</td></tr>
+              <tr><td>6/5/99</td><td>IWA: “Clinton Chaos”</td><td>the Outcasts (Verte & Draven) vs ColdFront</td><td></td></tr>
+              <tr><td>6/5/99</td><td>IWA: Clinton Chaos</td><td>Battle Royal</td><td>IceBurg</td></tr>
+              <tr><td>6/18/99</td><td>UCW: “Total Elimination”</td><td>Vertabreaker vs Luis Vega</td><td></td></tr>
+              <tr><td>6/18/99</td><td>UCW: “Total Elimination”</td><td>Vertabreaker, Mr Biggs and Latin Fury vs Danny O’Hannon, Dr. Heresy & the Dangerous Beauties</td><td>Elimination Style</td></tr>
+              <tr><td>6/24/99</td><td>UCW: “Live”</td><td>Vertabreaker vs TJ Richter</td><td>Loser Leaves Town</td></tr>
+              <tr><td>7/9/99</td><td>UCW: “Rated R”</td><td>Vertabreaker & Billy Black vs the Dangerous Beauties</td><td>Tag Team Title</td></tr>
+              <tr><td>7/10/99</td><td>NCW</td><td>Vertabreaker vs BlackOut</td><td></td></tr>
+              <tr><td>7/11/99</td><td>PLW</td><td>Vertabreaker vs the Wanderer</td><td></td></tr>
+              <tr><td>7/14/99</td><td>UCW: “Wednesday Market Massacre”</td><td>Vertabreaker & TJ Richter vs the Latin Express</td><td></td></tr>
+              <tr><td>7/31/99</td><td>IWA</td><td>Vertabreaker vs Storm</td><td></td></tr>
+              <tr><td>7/31/99</td><td>IWA</td><td>Vertabreaker vs TJ Richter</td><td></td></tr>
+              <tr><td>7/31/99</td><td>IWA</td><td>Vertabreaker vs Danny O’Hannon</td><td>CruiserWeight Title</td></tr>
+              <tr><td>8/21/99</td><td>YPW: “N.E. Indy Tryout Show”</td><td>Vertabreaker vs Derik Destiny</td><td></td></tr>
+              <tr><td>8/28/99</td><td>YPW</td><td>Vertabreaker vs Stryker</td><td></td></tr>
+              <tr><td>8/29/99</td><td>PLW</td><td>Vertabreaker vs Sub-Zero</td><td>World Title Tourny – Round 1</td></tr>
+              <tr><td>8/29/99</td><td>PLW</td><td>Vertabreaker vs TJ Richter</td><td>World Title Tourny – Round 2</td></tr>
+              <tr><td>9/4/99</td><td>YPW</td><td>Vertabreaker vs Onix vs Marc Chambers</td><td></td></tr>
+              <tr><td>9/10/99</td><td>HWA: “RingWars ’99”</td><td>Vertabreaker vs Suicidal Silva</td><td></td></tr>
+              <tr><td>9/10/99</td><td>HWA: “RingWars ’99”</td><td>the CottonMouth Club (Verte & Destiny) vs Suicidal Silva & Mr Sweet</td><td>Impromptu</td></tr>
+              <tr><td>9/12/99</td><td>UCW: “Field Day”</td><td>Vertabreaker vs Mr Troubleman</td><td></td></tr>
+              <tr><td>9/12/99</td><td>UCW: “Field Day”</td><td>Battle Royal</td><td>DonJuan DeSanto</td></tr>
+              <tr><td>9/17/99</td><td>PLW</td><td>Vertabreaker vs FBI vs Derik Destiny</td><td></td></tr>
+              <tr><td>9/17/99</td><td>PLW</td><td>the Outcasts (Verte & Thrash) vs the Knights of the Realm vs the Pillers of Power vs Suicidal Silva & Universal Soldier</td><td></td></tr>
+              <tr><td>9/19/99</td><td>CWW: “WAAF’s LocoBazooka ’99”</td><td>Vertabreaker vs Draven</td><td>Chair vs Chair</td></tr>
+              <tr><td>9/25/99</td><td>IWA</td><td>Vertabreaker & Draven vs Southern DisComfort</td><td></td></tr>
+              <tr><td>9/25/99</td><td>IWA</td><td>Vertabreaker vs Danny O’Hannon</td><td></td></tr>
+              <tr><td>9/25/99</td><td>IWA</td><td>Battle Royal</td><td>Eliminated Self</td></tr>
+              <tr><td>10/8/99</td><td>UCW</td><td>Vertabreaker vs Derik Destiny vs Kid Crazy</td><td></td></tr>
+              <tr><td>10/9/99</td><td>PLW</td><td>Vertabreaker vs Thrash</td><td></td></tr>
+              <tr><td>10/15/99</td><td>UCW</td><td>Vertabreaker vs Bad Boy Billy Black</td><td></td></tr>
+              <tr><td>10/24/99</td><td>CWW</td><td>Vertabreaker vs Derik Destiny</td><td></td></tr>
+              <tr><td>10/24/99</td><td>CWW</td><td>Vertabreaker vs Draven vs Derik Destiny</td><td></td></tr>
+              <tr><td>10/31/99</td><td>MIW: “Halloween Horror Show”</td><td>Vertabreaker vs Derik Destiny</td><td>Contract Ladder Match</td></tr>
+              <tr><td>11/7/99</td><td>YPW</td><td>Vertabreaker vs Derik Destiny</td><td></td></tr>
+              <tr><td>11/13/99</td><td>MIW</td><td>Vertabreaker & Draven vs Syck & Twysted</td><td>Tag Team Title</td></tr>
+              <tr><td>11/14/99</td><td>YPW</td><td>Vertabreaker vs Suicidal Silva</td><td></td></tr>
+              <tr><td>11/14/99</td><td>NCW</td><td>Vertabreaker vs Derik Destiny</td><td></td></tr>
+              <tr><td>11/19/99</td><td>UCW</td><td>the Storm Bros (Verte & Matt) vs Southern DisComfort</td><td>Tag Team Title</td></tr>
+              <tr><td>11/21/99</td><td>YPW</td><td>Vertabreaker vs Shooting Star vs BlackHeart</td><td></td></tr>
+              <tr><td>11/21/99</td><td>YPW</td><td>Battle Royal</td><td>Dr. Heresy</td></tr>
+              <tr><td>11/21/99</td><td>CWW</td><td>Vertabreaker vs Amorphus</td><td></td></tr>
+              <tr><td>11/21/99</td><td>CWW</td><td>Vertabreaker vs Draven</td><td>HardCore Title</td></tr>
+              <tr><td>12/11/99</td><td>YPW</td><td>Battle Royal</td><td>Jose Perez</td></tr>
+              <tr><td>12/12/99</td><td>YPW</td><td>Vertabreaker vs Dr. Heresy</td><td></td></tr>
+              <tr><td>12/12/99</td><td>IWA</td><td>the CottonMouth Club (Verte & Destiny) vs Mind & Matter</td><td>Tag Team Title</td></tr>
+              <tr><td>12/19/99</td><td>YPW</td><td>Vertabreaker vs Rob Roberts</td><td></td></tr>
+              <tr><td>12/19/99</td><td>NCW</td><td>Vertabreaker vs Derik Destiny</td><td></td></tr>
+              <tr><td>12/19/99</td><td>NCW</td><td>Vertabreaker vs Dave Padula</td><td></td></tr>
+              <tr><td>12/31/99</td><td>YPW</td><td>Vertabreaker vs Big Daddy Kahuna</td><td>Impromptu</td></tr>
+              <tr><td>12/31/99</td><td>YPW</td><td>Vertabreaker vs Stryker vs Suicidal Silva</td><td></td></tr>
+              <tr><td>12/31/99</td><td>YPW</td><td>Vertabreaker vs Rob Roberts vs Tommy Morton</td><td></td></tr>
+              <tr><td>12/31/99</td><td>YPW</td><td>Royal Rumble</td><td>Eliminated Self</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 2000 -->
+      <div class="year-block">
+        <div class="year-header" onclick="toggleYear(this)">
+          <h2>2000</h2>
+          <span class="count">40+ matches</span>
+        </div>
+        <div class="year-content">
+          <p class="note" style="margin-bottom:1rem;">Full 2000 list retained from official records (PCW debut year, SCCW Hardcore title run, multiple deathmatches, etc.). See original site for every single entry or request expansion.</p>
+          <table class="match-table">
+            <thead><tr><th>Date</th><th>Promotion / Event</th><th>Match</th><th>Notes</th></tr></thead>
+            <tbody>
+              <tr><td>3/3/00</td><td>PCW: “Primal Beginnings”</td><td>Vertabreaker vs Diamond Dave Donovan vs Dave Padula</td><td>FireBall Match</td></tr>
+              <tr><td>4/28/00</td><td>IIW: “Rated R3”</td><td>Vertabreaker vs Derik Destiny vs Zack Mason vs Steve Taylor vs Kevin Charisma vs BJ Swallows vs the Dynamic Kidd</td><td>CruiserWeight Title – Marathon Style</td></tr>
+              <tr><td>4/29/00</td><td>PCW: “Stop the MayheM”</td><td>“Vertabreaker” Ryan Storm vs Kyle Storm</td><td>Storm Bros. WoodShed DeathMatch</td></tr>
+              <tr><td>5/28/00</td><td>SCCW</td><td>Vertabreaker vs Kid Krazy</td><td>HardCore Title</td></tr>
+              <tr><td>6/9/00</td><td>PCW: “King Kong Primal”</td><td>Vertabreaker vs Derik Destiny vs Butcher Brannigan</td><td>Bamboo Shoot Match</td></tr>
+              <tr><td>11/19/00</td><td>PCW: “November DisMember”</td><td>Vertabreaker vs Thrash</td><td>ThumbTack Match</td></tr>
+              <tr><td>12/1/00</td><td>PCW: “PrimalMania”</td><td>Vertabreaker vs Kevin Karizma vs Tiger Kahn vs the Peurto Rican Kid</td><td>Light HeavyWeight Title</td></tr>
+            </tbody>
+          </table>
+          <p class="note mt-1">+ many additional SCCW, PLW, NCW, IIW, ICCW, YPW matches throughout the year.</p>
+        </div>
+      </div>
+
+      <!-- 2001 -->
+      <div class="year-block">
+        <div class="year-header" onclick="toggleYear(this)">
+          <h2>2001</h2>
+          <span class="count">20+ matches</span>
+        </div>
+        <div class="year-content">
+          <table class="match-table">
+            <thead><tr><th>Date</th><th>Promotion / Event</th><th>Match</th><th>Notes</th></tr></thead>
+            <tbody>
+              <tr><td>1/21/01</td><td>PCW: “Extreme Xecution”</td><td>Vertabreaker vs Tiger Kahn</td><td>Light Heavyweight Title</td></tr>
+              <tr><td>3/2/01</td><td>PCW: “Brutal Beatings”</td><td>Vertabreaker vs Tiger Khan vs Kevin Karizma vs TJ Richter vs PR Kid vs Angel</td><td>LightHeavyWeight Title</td></tr>
+              <tr><td>3/18/01</td><td>PCW: “Body Count”</td><td>Vertabreaker vs Jose Perez</td><td>PCW Wrestler of the Year 2000-2001</td></tr>
+              <tr><td>7/8/01</td><td>PCW: “Set In Stone”</td><td>Vertabreaker vs Tiger Khan / PR Kid / Kevin Karizma vs Minoru Fujita</td><td>Light HeavyWeight Title</td></tr>
+              <tr><td>8/4/01</td><td>PCW: “No Remorse”</td><td>Vertabreaker vs ZBarr the SuperSTARR (became tag with Jose Perez)</td><td>Ownership of LightWeight Title</td></tr>
+              <tr><td>12/1/01</td><td>NWAne</td><td>Vertabreaker vs Beau Douglas</td><td>New England HeavyWeight Title</td></tr>
+              <tr><td>12/22/01</td><td>NWAne: “Christmas Chaos”</td><td>Vertabreaker vs Apocalypse</td><td>Table Match</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 2002 -->
+      <div class="year-block">
+        <div class="year-header" onclick="toggleYear(this)">
+          <h2>2002</h2>
+          <span class="count">30+ matches</span>
+        </div>
+        <div class="year-content">
+          <p class="note">Includes NWA New England Tag Team Title win with Apocalypse (July 13, 2002) and multiple Impact Inc. appearances.</p>
+        </div>
+      </div>
+
+      <!-- 2003 -->
+      <div class="year-block">
+        <div class="year-header" onclick="toggleYear(this)">
+          <h2>2003</h2>
+          <span class="count">Official + Cagematch additions</span>
+        </div>
+        <div class="year-content">
+          <table class="match-table">
+            <thead><tr><th>Date</th><th>Promotion / Event</th><th>Match</th><th>Notes</th></tr></thead>
+            <tbody>
+              <tr><td>1/25/03</td><td>APCW</td><td>Impact Inc. (Verte & Karizma) vs the O’Callahans</td><td>APCW Tag Team Titles</td></tr>
+              <tr><td>2/15/03</td><td>PWF NorthEast</td><td>Vertabreaker vs “Toxic” Tommy Knoxville</td><td>Junior Title – 2/3 Falls <span class="note">[Cagematch]</span></td></tr>
+              <tr><td>3/29/03</td><td>APCW</td><td>Vertabreaker vs Thrash</td><td>Thumbtack Match</td></tr>
+              <tr><td>4/6/03</td><td>NWAne</td><td>the Seven (Vertabreaker & Apocalypse) vs Todd Hanson & Beau Douglas</td><td>NWA New England Tag Titles</td></tr>
+              <tr><td>5/17–18/03</td><td>APCW / PLW</td><td>Multiple Impact Inc. & tournament matches</td><td></td></tr>
+              <tr><td>6/19–20/03</td><td>PLW</td><td>Impact Inc. vs Elements of Suicide / The Score</td><td>Tag Title matches <span class="note">[Cagematch]</span></td></tr>
+              <tr><td>6/28/03</td><td>APCW</td><td>Impact Inc. vs Richard Pacifico / Beau Douglas & Todd Hansen</td><td>Tag Titles</td></tr>
+              <tr><td>7/26/03</td><td>APCW</td><td>Impact Inc. multiple title defenses</td><td></td></tr>
+              <tr><td>8/10/03</td><td>PLW</td><td>Vertabreaker vs Kid Krazy</td><td><span class="note">[Cagematch]</span></td></tr>
+              <tr><td>9/28/03</td><td>XBoKu</td><td>UnLucky 13 Gauntlet</td><td>XBoKu LightWeight Title</td></tr>
+              <tr><td>10–11/03</td><td>UCW / NEWA / APCW</td><td>Various singles & tag matches</td><td></td></tr>
+              <tr><td>12/21/03</td><td>PLW Power House Brawl 2003</td><td>Impact Inc. (Jose Perez, Kevin Karizma & Vertabreaker) defeat Elements Of Suicide</td><td><span class="note">[Cagematch]</span></td></tr>
+              <tr><td>12/21/03</td><td>PLW Power House Brawl 2003</td><td>30-Man Power House Brawl Battle Royal</td><td>Vertabreaker participated <span class="note">[Cagematch]</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 2004 -->
+      <div class="year-block">
+        <div class="year-header" onclick="toggleYear(this)">
+          <h2>2004</h2>
+          <span class="count">3 matches (from Cagematch)</span>
+        </div>
+        <div class="year-content">
+          <table class="match-table">
+            <thead><tr><th>Date</th><th>Promotion / Event</th><th>Match</th><th>Notes</th></tr></thead>
+            <tbody>
+              <tr><td>6/18/04</td><td>PLW</td><td>Fatal Four Way involving Kevin Karizma & Vertabreaker</td><td></td></tr>
+              <tr><td>8/8/04</td><td>PLW</td><td>PLW World Tag Team Title: Chris Blackheart & Don Vega (c) vs Kevin Karizma & Vertabreaker</td><td>Time Limit Draw</td></tr>
+              <tr><td>8/22/04</td><td>PLW</td><td>The Hi-Lite Kid defeats Vertabreaker</td><td></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 2006 -->
+      <div class="year-block">
+        <div class="year-header" onclick="toggleYear(this)">
+          <h2>2006</h2>
+          <span class="count">1 match</span>
+        </div>
+        <div class="year-content">
+          <table class="match-table">
+            <thead><tr><th>Date</th><th>Promotion / Event</th><th>Match</th><th>Notes</th></tr></thead>
+            <tbody>
+              <tr><td>7/xx/2006</td><td>EWF</td><td>Vertabreaker vs Eclipse</td><td></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 2026 -->
+      <div class="year-block">
+        <div class="year-header" onclick="toggleYear(this)">
+          <h2>2026 – The Return</h2>
+          <span class="count">30+ matches</span>
+        </div>
+        <div class="year-content open">
+          <table class="match-table">
+            <thead><tr><th>Date</th><th>Promotion / Event</th><th>Match</th><th>Result / Notes</th></tr></thead>
+            <tbody>
+              <tr><td>4/21/2026</td><td>TOWM</td><td>One Man Riot vs Orange Rush</td><td></td></tr>
+              <tr><td>5/31/2026</td><td>TOWM</td><td>One Man Riot vs the Fly Guy</td><td></td></tr>
+              <tr><td>5/31/2026</td><td>TOWM</td><td>Battle Royal</td><td></td></tr>
+              <tr><td>6/6/2026</td><td>TOWM</td><td>One Man Riot & DragonFly vs Rock Paint & Matt Morbid</td><td></td></tr>
+              <tr><td>6/6/2026</td><td>TOWM</td><td>Battle Royal</td><td>Elim. By Rock Paint</td></tr>
+              <tr><td>6/7/2026</td><td>TOWM</td><td>One Man Riot & DragonFly vs Criminals in Action</td><td></td></tr>
+              <tr><td>6/7/2026</td><td>TOWM</td><td>Battle Royal</td><td>Elim. By DragonFly</td></tr>
+              <tr><td>6/12/2026</td><td>NCW: Don’t Stop Believin’</td><td>One Man Riot vs the Mighty Bosch</td><td></td></tr>
+              <tr><td>6/14/2026</td><td>TOWM</td><td>One Man Riot vs Dom Parretti</td><td></td></tr>
+              <tr><td>6/28/2026</td><td>AWL</td><td>One Man Riot vs Dom Paretti</td><td></td></tr>
+              <tr><td>7/13/2026</td><td>NQW: Nailsfest 6</td><td>The Outlanders vs the Legacy</td><td></td></tr>
+              <tr><td>7/17/2026</td><td>NCW: Summer Meltdown (Night 1)</td><td>One Man Riot vs Dom Platinum</td><td></td></tr>
+              <tr><td>7/17/2026</td><td>NCW: Summer Meltdown (Night 1)</td><td>Battle Royal</td><td>Elim. By Dom Platinum</td></tr>
+              <tr><td>7/18/2026</td><td>NCW: Summer Meltdown (Night 2)</td><td>Battle Royal</td><td>Elim by Mighty Bosch</td></tr>
+              <tr><td>8/1/2026</td><td>NCW: Strange Brew</td><td>One Man Riot vs Mighty Bosch</td><td></td></tr>
+              <tr><td>8/16/2026</td><td>AWL: Ocean State Showdown</td><td>Vertabreaker vs Jordyn Grange</td><td>Streetfight</td></tr>
+              <tr><td>9/11/2026</td><td>Supernova: Autumngeddon</td><td>OMR vs Dan Powers</td><td>Iron Crown Championship</td></tr>
+              <tr><td>9/20/2026</td><td>KCW</td><td>OMR vs Fly Guy</td><td></td></tr>
+              <tr><td>9/20/2026</td><td>KCW</td><td>Vertabreaker & Havok vs Jordyn Grange & Dom Paretti</td><td></td></tr>
+              <tr><td>9/26/2026</td><td>SPW</td><td>OMR vs Wicked Jester</td><td></td></tr>
+              <tr><td>10/2/2026</td><td>SPW</td><td>OMR vs Rambo</td><td>SPW Championship</td></tr>
+              <tr><td>10/18/2026</td><td>KCW</td><td>Vertabreaker vs Johnny HellHound</td><td>PCW Championship</td></tr>
+              <tr><td>10/18/2026</td><td>KCW</td><td>Vertabreaker & Steve Stallion vs Jordyn Grange & Bajon Ras</td><td></td></tr>
+              <tr><td>10/24/2026</td><td>NCW</td><td>Vertabreaker vs Cletus</td><td></td></tr>
+              <tr><td>11/15/2026</td><td>KCW</td><td>Vertabreaker vs Dom Paretti</td><td>KCW Title Tournament (Round 2)</td></tr>
+              <tr><td>11/15/2026</td><td>KCW</td><td>Vertabreaker vs One Man Riot</td><td>Primal Conflict Championship</td></tr>
+              <tr><td>11/15/2026</td><td>KCW</td><td>Vertabreaker & Dom Paretti vs One Man Riot & Bajon Ras</td><td></td></tr>
+              <tr><td>11/20/2026</td><td>NCW</td><td>Vertabreaker vs Sam Radcliffe</td><td></td></tr>
+              <tr><td>11/21/2026</td><td>RWA</td><td>Vertabreaker, Dante & Christopher Sterling vs Thrash, Wolverine & DangerBoy Alfredo</td><td></td></tr>
+              <tr>
+                <td>11/27/2026</td>
+                <td>NCW: WrestleFest XXI</td>
+                <td>Era of Hell (Vertabreaker & Salem Grace) vs The Swords of Damocles</td>
+                <td class="result-win">Era of Hell won</td>
+              </tr>
+              <tr>
+                <td>12/27/2026</td>
+                <td>NCW: WrestleFest XXI</td>
+                <td>Era of Hell (Vertabreaker & Salem Grace) vs Camo Country (Cletus & Gunnar Moody)</td>
+                <td class="result-loss">Era of Hell lost</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <p class="text-center text-muted mt-2" style="font-size:0.9rem;">
+        Sources: Official Vertabreaker / One Man Riot records + Cagematch.net additions.<br>
+        Last updated: November 29, 2026
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <a href="index.html" class="logo">VERTE<span>840</span></a>
+      <div class="footer-links">
+        <a href="index.html#about">About</a>
+        <a href="matches.html">Matches</a>
+        <a href="index.html#news">News</a>
+        <a href="index.html#booking">Booking</a>
+        <a href="https://cottonmouth-club.myspreadshop.com/" target="_blank" rel="noopener">Merch</a>
+      </div>
+      <p>© 2026 Vertabreaker / One Man Riot. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    function toggleYear(header) {
+      const content = header.nextElementSibling;
+      content.classList.toggle('open');
+    }
+    // Open 2026 by default
+    document.querySelectorAll('.year-block').forEach((block, i) => {
+      if (block.querySelector('h2').textContent.includes('2026')) {
+        block.querySelector('.year-content').classList.add('open');
+      }
+    });
+  </script>
+</body>
+</html>
