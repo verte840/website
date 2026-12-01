@@ -1,4 +1,3 @@
-// Simple mobile nav toggle + smooth active state
 document.addEventListener('DOMContentLoaded', () => {
   const toggle = document.getElementById('menuToggle');
   const nav = document.getElementById('navLinks');
@@ -9,7 +8,6 @@ document.addEventListener('DOMContentLoaded', () => {
       toggle.textContent = nav.classList.contains('open') ? '✕' : '☰';
     });
 
-    // Close menu when a link is clicked
     nav.querySelectorAll('a').forEach(link => {
       link.addEventListener('click', () => {
         nav.classList.remove('open');
@@ -17,25 +15,9 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
   }
-
-  // Optional: highlight current section in nav while scrolling
-  const sections = document.querySelectorAll('section[id]');
-  const navLinks = document.querySelectorAll('.nav-links a');
-
-  window.addEventListener('scroll', () => {
-    let current = '';
-    sections.forEach(section => {
-      const sectionTop = section.offsetTop - 80;
-      if (scrollY >= sectionTop) {
-        current = section.getAttribute('id');
-      }
-    });
-
-    navLinks.forEach(link => {
-      link.classList.remove('active');
-      if (link.getAttribute('href') === `#${current}`) {
-        link.classList.add('active');
-      }
-    });
-  });
 });
+
+function toggleYear(header) {
+  const content = header.nextElementSibling;
+  content.classList.toggle('open');
+}
